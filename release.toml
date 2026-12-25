@@ -3,7 +3,7 @@ sign-commit = true
 sign-tag = true
 push = true
 publish = false
-pre-release-commit-message = "Bump {{crate_name}} v{{version}}"
+pre-release-commit-message = "chore(release): prepare for v{{version}}"
 tag-message = "v{{version}}"
 # Hooks also run during dry runs, so only print the changelog entry then.
 pre-release-hook = ["sh", "-c", '''
