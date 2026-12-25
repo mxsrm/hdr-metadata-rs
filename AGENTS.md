@@ -41,5 +41,5 @@ Own this codebase long-term: make practical, maintainable decisions.
 
 ## Releases
 
-- Release only when asked: `just release <level>` commits, tags, pushes and publishes a GitHub release. Preview with `cargo release <level>`.
+- Release only when asked: `just release <level>` commits, tags, pushes and publishes a GitHub release. Preview with `just release-preview <level>`.
 - Never edit `CHANGELOG.md` or bump the version by hand; the release does both.

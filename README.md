@@ -53,6 +53,6 @@ toolchain for formatting and Clippy.
 - `just deny` and `just audit` check the dependencies with
   [cargo-deny](https://github.com/EmbarkStudios/cargo-deny) and
   [cargo-audit](https://github.com/rustsec/rustsec/tree/main/cargo-audit).
-- `just release <level>` publishes a signed release with
-  [cargo-release](https://github.com/crate-ci/cargo-release) and
-  [git-cliff](https://git-cliff.org). `cargo release <level>` previews it.
+- `just release <level>` publishes a signed release with the
+  [GitHub CLI](https://cli.github.com). `just release-preview <level>` previews it.
+  The level is `major`, `minor` or `patch`.
